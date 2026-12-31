@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" role="img" aria-label="Forearm Plank start and finish position illustration">
+<rect x="4" y="4" width="312" height="162" rx="14" fill="#f0f3ef"/>
+<path d="M20 139H300" stroke="#b7c2ba" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#287b58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="86" cy="43" r="11" fill="#287b58" stroke="none"/><path d="M86 56L86 91 65 119M86 91L108 119M86 66L65 82M86 66L106 82"/>
+<circle cx="235" cy="43" r="11" fill="#287b58" stroke="none"/><path d="M235 56L235 91 214 119M235 91L256 119M235 66L214 82M235 66L256 82"/>
+</g>
+<path d="M145 84h30m-8-8 8 8-8 8" fill="none" stroke="#8a968e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="155" text-anchor="middle" font-size="11" fill="#53615a">START</text><text x="235" y="155" text-anchor="middle" font-size="11" fill="#53615a">MOVEMENT</text></svg>
